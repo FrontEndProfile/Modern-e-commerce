@@ -1,0 +1,24 @@
+.app-header {
+  display: flex;
+  align-items: center;
+  margin: auto;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+
+  .logo {
+    height: 32px;
+    width: auto;
+  }
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.header-right {
+  display: flex;
+  gap: 8px;
+}
